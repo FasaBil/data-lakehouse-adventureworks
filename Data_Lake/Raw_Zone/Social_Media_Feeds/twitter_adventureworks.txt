@@ -1,0 +1,5 @@
+@user1: Pengiriman sepeda dari vendor adventureworks hari ini sangat lambat, mengecewakan!
+@user2: Suka banget sama kualitas komponen dari adventureworks, pengiriman ekspresnya mantap.
+@user3: adventureworks tolong perbaiki logistik pengiriman kargo kalian, banyak barang lecet.
+@user4: Layanan OVERSEAS DELUXE untuk produk adventureworks sungguh luar biasa cepat.
+@user5: harga sparepart adventureworks naik terus, vendornya siapa sih ini?
